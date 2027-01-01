@@ -16,8 +16,7 @@ jetty.libs: lib/javax.servlet-2.5.0.jar;version=file,\
 	osgi.r5;version=1.0.1,\
 	lib/javax.xml.stream-1.0.1.jar;version=file,\
 	ee.j2se;version=${javac.ee},\
-	${jetty.libs},\
-	aQute.jpm.bndrepo;version=1.0;packages=*
+	${jetty.libs}
 -testpath: \
 	junit.osgi,\
 	org.mockito.mockito-all
@@ -61,13 +60,9 @@ Private-Package:  \
 	${bindex-pkgs},\
 	${repoindex-pkgs},\
 	org.osgi.framework;-split-package:=first,\
-	aQute.bnd.jpm,\
-	aQute.jpm.facade.repo,\
 	aQute.jsonrpc.proxy,\
 	aQute.rest.urlclient,\
-	aQute.service.library,\
-	aQute.jsonrpc.domain,\
-	aQute.struct
+	aQute.jsonrpc.domain
 Conditional-Package:\
 	aQute.lib.*;-split-package:=first,\
 	aQute.libg.*;-split-package:=first
