@@ -1,0 +1,16 @@
+CREDITS — AArpotech1 Toolbox
+
+Bnd (the engine room, under bnd/) — the OSGi build toolbox created
+by Peter Kriens and aQute SARL with its many contributors.
+Copyright (c) aQute SARL. Licensed under the Apache License 2.0;
+each module's LICENSE file is preserved in place. Thank you to the
+Bnd project for a toolbox that has served Java builders since 2000.
+
+The Gradle build system (wrapper, gradle-2.1) — Gradle Inc.,
+Apache License 2.0. The Java platform — OpenJDK, GPL-2.0 with the
+Classpath Exception.
+
+The AARPOTECH parts — the selection (drivers, code and tools only),
+the install script, and the house auto-update with build-on-install —
+are by Aarpotech1, assembled under the AARPOTECH acknowledgment law:
+every maker thanked by name in every build.

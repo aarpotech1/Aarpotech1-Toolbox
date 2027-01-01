@@ -1,0 +1,11 @@
+-plugin: \
+\
+    aQute.bnd.jpm.Repository; \
+        name=JPM; \
+        location=cache/shas; \
+        index=${workspace}/cnf/jpm4j.json, \
+\
+	aQute.bnd.deployer.repository.wrapper.Plugin; \
+		location="cache/wrapper"; \
+		augments=augments.properties; \
+		reset.cache=true

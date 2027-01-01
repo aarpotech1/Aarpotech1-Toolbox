@@ -1,0 +1,46 @@
+Private-Package: \
+	com.example.demo,\
+	test
+Bundle-Activator: com.example.demo.Activator
+Bundle-SymbolicName: demo
+
+-testpath: \
+	com.springsource.org.junit;version=4.11, \
+	biz.aQute.junit; version=snapshot
+
+-runpath: \
+	org.apache.felix.framework;version='[4.2.1,5]', \
+	biz.aQute.launcher; version=snapshot
+ 	
+-runbundles: org.apache.felix.scr,\
+	org.apache.felix.configadmin, \
+	com.springsource.org.junit; version=4.11
+	
+
+Bundle-Activator: test.TestActivator
+
+Import-Package: \
+	junit.framework;resolution:=optional,\
+	*
+
+-buildpath: \
+	osgi.core;version=4.3.1,\
+	ee.j2se;version=1.5.0,\
+	biz.aQute.bnd.annotation;version=latest,\
+	com.springsource.org.junit
+	
+-runtrace: true
+-runvm: 
+#"-Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=1044"
+
+-runee: JavaSE-1.6
+
+base.version:   1.1.0
+
+-nojunit: true
+-releaserepo:
+Export-Package: \
+	test.api
+
+	
+#-export: x.bndrun

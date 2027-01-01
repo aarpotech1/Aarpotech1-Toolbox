@@ -1,0 +1,13 @@
+-buildpath: \
+    ee.j2se;version=${javac.ee}
+-testpath: \
+    com.springsource.junit
+
+Export-Package: aQute.lib.*, aQute.libg.*, aQute.configurable, aQute.service.*
+Bundle-Description: A library to be statically linked. Contains many small utilities. This bundle \
+ should not be installed in a framework, it is compile only.
+
+
+
+-baselinerepo: Main
+-baseline: *

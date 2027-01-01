@@ -1,0 +1,26 @@
+FCC NOTICE — SOFTWARE ONLY. This program is software only. It contains
+no radio transmitter and no radio receiver of its own, it emits no
+radio-frequency energy, and it is not a radio frequency device under
+47 CFR 2.801 or 47 CFR Part 15; no FCC equipment authorization is
+required for this software, none is held for it, and AARPOTECH claims
+no FCC certification, approval, or endorsement for it.
+
+This system communicates over your own internet connection, through
+your own device's network equipment — your phone, computer, router, and
+Wi-Fi radio — using those devices' normal network interfaces. Any
+radio transmission is made by that hardware, under its own
+manufacturer's Part 15 authorization; the maker of this software is
+not the manufacturer of your hardware and is not the grantee of its
+authorization. Operation of any radio frequency device is subject to
+the condition that it must not cause harmful interference (47 CFR
+15.5).
+
+This software runs on your own accounts and your own network. It is
+not designed or marketed to intercept private communications, and it
+must not be used to intercept them (47 CFR 15.9; 18 U.S.C. 2511;
+47 U.S.C. 605).
+
+House rule, kept on every program: no bare "FCC COMPLIANT" stamp is
+printed on this software, because the FCC authorizes equipment, not
+software. This notice is the whole of the claim, and every sentence of
+it can be checked against the cited rules.

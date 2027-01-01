@@ -1,0 +1,12 @@
+-resourceonly: true
+
+Bundle-Description: Embedded Repo for bnd workspace.
+-includeresource: \
+	biz.aQute.launcher/biz.aQute.launcher-latest.jar=${repo;biz.aQute.launcher;snapshot}, \
+	biz.aQute.junit/biz.aQute.junit-latest.jar=${repo;biz.aQute.junit;snapshot}
+
+-dependson: \
+    biz.aQute.junit, \
+    biz.aQute.launcher
+
+-digests: MD5, SHA1

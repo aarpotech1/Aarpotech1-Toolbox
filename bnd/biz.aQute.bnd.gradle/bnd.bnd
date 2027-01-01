@@ -1,0 +1,19 @@
+-dependson: biz.aQute.bnd.embedded-repo
+
+Private-Package: \
+    aQute.bnd.gradle.*
+
+-digests: MD5, SHA1
+
+Bundle-Description: The bnd gradle plugin.
+
+-buildpath: \
+  ee.j2se;version=${javac.ee}, \
+  aQute.libg;version=latest, \
+  biz.aQute.bndlib;version=latest
+
+-includeresource: \
+  OSGI-OPT/src=src, \
+  resources, \
+  @${repo;biz.aQute.bndlib;latest}!/!META-INF/*, \
+  embedded-repo.jar=${repo;biz.aQute.bnd.embedded-repo;snapshot}
