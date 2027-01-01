@@ -1,5 +1,7 @@
 # AArpotech1 Toolbox
 
+**The Swiss Army knife for Java code.**
+
 The AARPOTECH developer toolbox, by Aarpotech1. Its engine room is
 **Bnd** — the OSGi build toolbox by aQute — carried here as the
 drivers, the code, and the tools: the bnd library, the launcher and
